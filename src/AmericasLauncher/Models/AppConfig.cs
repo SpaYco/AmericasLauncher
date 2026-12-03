@@ -9,6 +9,9 @@ public sealed class AppConfig
     /// <summary>FoxHound page: the release tag of the FoxHound zip that was unpacked.</summary>
     public string FoxHoundTag { get; set; } = "";
 
+    /// <summary>OceanDrive page: the version of the complete Windows package installed.</summary>
+    public string OceanDriveVersion { get; set; } = "";
+
     /// <summary>Darner page: the release tag of the darner.exe that was downloaded.</summary>
     public string NvidiaTag { get; set; } = "";
 

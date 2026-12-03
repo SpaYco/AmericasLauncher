@@ -95,7 +95,9 @@ Click **Launch Game**. A short notice appears first. Click **Stop Game** (the sa
 
 ### How the different runners work
 
-Most runners follow the steps above. These four work differently:
+Most runners follow the steps above. These runners work differently:
+
+- **OceanDrive:** Open **Launch > OceanDrive** and click **Install / Update** to download and verify the complete Windows package from [oceanport.site](https://oceanport.site/). No local build is required. **Check for updates** compares the installed version with the stable feed. **Open OceanDrive** starts its own launcher: choose your game folder, configure graphics and press **Play** there. Close OceanDrive and its game before updating. Settings and logs remain in `%LOCALAPPDATA%\OceanDrive`; saves and caches remain in `%LOCALAPPDATA%\victory`. No game files are included.
 
 - **Darner (Old Nvidia-VIctory):** Darner has its own page under **Launch** instead of a normal card.
   - **Install last** downloads the newest `darner.exe` from its [Codefloe releases](https://codefloe.com/TrustNo1/Darner/releases). **Install old** lets you pick an earlier release, for example if the newest one has a problem.
@@ -144,6 +146,7 @@ Runners are configured in [`src/AmericasLauncher/Data/runners.json`](src/America
 | Runner | Based On | Best with | Repository |
 |---|---|---|---|
 | **XCL** | Independent Xbox Series compatibility layer | Both | [xcl-dev/xcl](https://github.com/xcl-dev/xcl) |
+| **OceanDrive** | VIctory runtime with its own Windows launcher (prebuilt package, Launch sub-page) | Hardware-dependent; DLSS requires supported Nvidia hardware | [SpaYco/OceanDrive](https://oceanport.site/SpaYco/OceanDrive) |
 | **Darner (Old Nvidia-VIctory)** | VIctory fork (Nvidia) | Nvidia | [TrustNo1/Darner](https://codefloe.com/TrustNo1/Darner) (Codefloe) |
 | **CGBJ - Victory Based** | VIctory fork | Nvidia | [DoubleGhosty/cool_fox](https://github.com/DoubleGhosty/cool_fox) |
 | **ReVIctory** | VIctory fork (AMD RDNA 4) | Both | [ReTerryDavis/ReVIctory](https://github.com/ReTerryDavis/ReVIctory) |
@@ -199,6 +202,8 @@ dotnet publish -c Release -r win-x64 --self-contained false -o publish
 Launcher configuration and built runner sources are stored in `%LocalAppData%\AmericasLauncher\`.
 
 ## Adding a Runner
+
+The OceanDrive installer checks can be run with `dotnet run --project tests/OceanDrive/OceanDrive.Tests.csproj -c Release`. Add `-- --live` to also download, verify and install the current stable package into a temporary folder, which is removed after the check. These checks never launch the game.
 
 Add an entry to `src/AmericasLauncher/Data/runners.json`:
 

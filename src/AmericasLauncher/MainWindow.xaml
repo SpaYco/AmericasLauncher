@@ -746,6 +746,12 @@
                             </StackPanel>
                         </RadioButton>
 
+                        <RadioButton x:Name="OceanDriveNavButton" GroupName="Nav"
+                                     Style="{StaticResource NavRadioStyle}" Margin="22,-2,0,4"
+                                     Height="38" FontSize="13" Checked="Nav_Checked">
+                            <TextBlock Text="OceanDrive" VerticalAlignment="Center"/>
+                        </RadioButton>
+
                         <!-- Save and Mods (Darner based runners) -->
                         <RadioButton x:Name="SaveNavButton" GroupName="Nav" Style="{StaticResource NavRadioStyle}" Checked="Nav_Checked">
                             <StackPanel Orientation="Horizontal">
@@ -1655,6 +1661,40 @@
                         </ItemsControl>
                     </ScrollViewer>
                 </Grid>
+
+                <!-- VIEW: OCEANDRIVE (complete standalone Windows package) -->
+                <ScrollViewer x:Name="OceanDriveView" Visibility="Collapsed" VerticalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <TextBlock FontSize="22" FontWeight="Bold" Foreground="#F8FAFC">
+                            <Run Text="OceanDrive"/><Run Text="  by SpaYco" FontSize="11.5" FontWeight="Normal" Foreground="#94A3B8"/>
+                        </TextBlock>
+                        <TextBlock Text="Install the complete Windows package, then open OceanDrive to choose your game folder and press Play. OceanDrive manages its own graphics settings, updates and logs. Bring your own game files."
+                                   FontSize="12.5" Foreground="#94A3B8" TextWrapping="Wrap" Margin="0,4,0,12"/>
+                        <Border Background="#E0212838" BorderBrush="#2E3A52" BorderThickness="1" CornerRadius="12" Padding="20,14" Margin="0,0,0,10">
+                            <StackPanel>
+                                <TextBlock Text="Get OceanDrive" FontSize="14" FontWeight="Bold" Foreground="#F8FAFC"/>
+                                <TextBlock x:Name="OceanDriveStatusText" FontSize="12" Foreground="#94A3B8" TextWrapping="Wrap" Margin="0,4,0,8" AutomationProperties.LiveSetting="Polite"/>
+                                <WrapPanel>
+                                    <Button x:Name="OceanDriveInstallButton" Style="{StaticResource PatriotBlueButton}" Content="Install / Update"
+                                            Margin="0,0,10,8" Click="OceanDriveInstall_Click"/>
+                                    <Button x:Name="OceanDriveCheckButton" Style="{StaticResource SecondaryButton}" Content="Check for updates"
+                                            Margin="0,0,10,8" Click="OceanDriveCheck_Click"/>
+                                    <Button Style="{StaticResource SecondaryButton}" Content="Website"
+                                            Margin="0,0,10,8" Click="OceanDriveWebsite_Click"/>
+                                </WrapPanel>
+                            </StackPanel>
+                        </Border>
+                        <Border Background="#E0212838" BorderBrush="#2E3A52" BorderThickness="1" CornerRadius="12" Padding="20,14">
+                            <StackPanel>
+                                <TextBlock Text="Play" FontSize="14" FontWeight="Bold" Foreground="#F8FAFC"/>
+                                <TextBlock Text="Choose your game folder and graphics options in OceanDrive. Close OceanDrive and its game before installing an update. Requires Windows x64, DirectX 12 / Shader Model 6.6 and an AVX2-capable CPU."
+                                           FontSize="12.5" Foreground="#94A3B8" TextWrapping="Wrap" Margin="0,4,0,8"/>
+                                <Button x:Name="OceanDriveOpenButton" Style="{StaticResource PatriotRedButton}" Content="Open OceanDrive"
+                                        HorizontalAlignment="Left" Click="OceanDriveOpen_Click"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
 
                 <!-- VIEW: FOXHOUND (a sub-page of Launch; a standalone program with its own settings window) -->
                 <ScrollViewer x:Name="FoxHoundView" Visibility="Collapsed" VerticalScrollBarVisibility="Auto">
