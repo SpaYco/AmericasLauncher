@@ -1,7 +1,7 @@
 <h1 align="center">☕ <a href="https://buymeacoffee.com/americaslauncher"><b>मुझे एक कॉफ़ी पिलाएँ</b></a></h1>
 <p align="center"><b>Americas Launcher को सपोर्ट करने और विकसित करने के लिए आप मुझे एक कॉफ़ी पिला सकते हैं। याद रखें, Launcher मुफ़्त है और हमेशा मुफ़्त ही रहेगा!</b></p>
 
-[English](../README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | [Português (BR)](README.pt-BR.md) | **हिन्दी** | [Українська](README.uk.md) | [Français](README.fr.md)
+[English](../README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | [Português (BR)](README.pt-BR.md) | **हिन्दी** | [Українська](README.uk.md) | [Français](README.fr.md) | [ไทย](README.th.md)
 
 ## विषय-सूची
 
@@ -60,7 +60,7 @@
 Launch पेज पर **Install / Update** पर क्लिक करें। लॉन्चर सब कुछ अपने-आप करता है:
 
 - runner को चाहिए टूल (Git, Visual Studio C++ Build Tools और Rust) जाँचता है और जो नहीं हैं उन्हें `winget` से इंस्टॉल करता है। पहली बार इसमें कई मिनट लग सकते हैं।
-- ज़्यादातर runner **सोर्स प्रोजेक्ट** हैं: लॉन्चर `git` से GitHub या Codefloe से कोड डाउनलोड करता है और आपके PC पर **बिल्ड** करता है। हर कदम नीचे के लॉग बॉक्स में दिखता है।
+- ज़्यादातर runner **सोर्स प्रोजेक्ट** हैं: लॉन्चर `git` से GitHub या git.gtahub.st से कोड डाउनलोड करता है और आपके PC पर **बिल्ड** करता है। हर कदम नीचे के लॉग बॉक्स में दिखता है।
 - पूरा होने पर कार्ड बताता है कि runner इंस्टॉल हो गया है। बाद में **Check Update / Update** नया संस्करण लेता है।
 
 ### 4. गेम शुरू करें
@@ -72,7 +72,7 @@ Launch पेज पर **Install / Update** पर क्लिक करें
 ज़्यादातर runner ऊपर के कदमों का पालन करते हैं। ये चार अलग तरीके से काम करते हैं:
 
 - **Darner (Old Nvidia-VIctory):** इसका **Launch** में अपना पेज है, सामान्य कार्ड नहीं।
-  - **Install last** [Codefloe releases](https://codefloe.com/TrustNo1/Darner/releases) से नवीनतम `darner.exe` डाउनलोड करता है। **Install old** आपको पिछला release चुनने देता है, जैसे जब नया वाला कोई समस्या दे रहा हो।
+  - **Install last** [git.gtahub.st releases](https://git.gtahub.st/TrustNo1/Darner/releases) से नवीनतम `darner.exe` डाउनलोड करता है। **Install old** आपको पिछला release चुनने देता है, जैसे जब नया वाला कोई समस्या दे रहा हो।
   - दोनों पहले गेम फ़ाइलों वाला फ़ोल्डर पूछते हैं।
   - **Check for updates** बताता है कि नया संस्करण है या नहीं।
   - **Play with Framegen** गेम शुरू करता है। उसका आउटपुट और एक इनपुट बॉक्स पेज पर दिखते हैं।

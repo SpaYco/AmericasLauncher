@@ -1,7 +1,7 @@
 <h1 align="center">☕ <a href="https://buymeacoffee.com/americaslauncher"><b>BANA BİR KAHVE ISMARLA</b></a></h1>
 <p align="center"><b>Americas Launcher'ı desteklemek ve geliştirmek için bana bir kahve ısmarlayabilirsiniz. Unutmayın, Launcher ücretsizdir ve her zaman ücretsiz kalacaktır!</b></p>
 
-[English](../README.md) | **Türkçe** | [Русский](README.ru.md) | [中文](README.zh.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | [Português (BR)](README.pt-BR.md) | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [Français](README.fr.md)
+[English](../README.md) | **Türkçe** | [Русский](README.ru.md) | [中文](README.zh.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | [Português (BR)](README.pt-BR.md) | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [Français](README.fr.md) | [ไทย](README.th.md)
 
 ## İçindekiler
 
@@ -62,7 +62,7 @@ Bu bölüm, launcher'ı daha önce hiç kullanmamış kişiler için adım adım
 Launch sayfasında **Install / Update** düğmesine tıklayın. Launcher her şeyi sizin yerinize yapar:
 
 - Runner'ın ihtiyaç duyduğu araçları (Git, Visual Studio C++ Build Tools ve Rust) kontrol eder, eksik olanları `winget` ile kurar. İlk seferde birkaç dakika sürebilir.
-- Çoğu runner bir **kaynak kod projesidir**: launcher kodu `git` ile GitHub veya Codefloe'den indirir ve bilgisayarınızda **derler**. Her adımı alttaki günlük kutusunda izleyebilirsiniz.
+- Çoğu runner bir **kaynak kod projesidir**: launcher kodu `git` ile GitHub veya git.gtahub.st'den indirir ve bilgisayarınızda **derler**. Her adımı alttaki günlük kutusunda izleyebilirsiniz.
 - Bittiğinde kart, runner'ın kurulduğunu gösterir. Daha sonra **Check Update / Update** en yeni sürümü alır.
 
 ### 4. Oyunu başlatın
@@ -74,7 +74,7 @@ Launch sayfasında **Install / Update** düğmesine tıklayın. Launcher her şe
 Çoğu runner yukarıdaki adımları izler. Şu dördü farklı çalışır:
 
 - **Darner (Old Nvidia-VIctory):** Normal bir kart yerine **Launch** altında kendi sayfasına sahiptir.
-  - **Install last**, en yeni `darner.exe` dosyasını [Codefloe sürümlerinden](https://codefloe.com/TrustNo1/Darner/releases) indirir. **Install old** daha eski bir sürüm seçmenizi sağlar; örneğin en yenisi sorun çıkarıyorsa.
+  - **Install last**, en yeni `darner.exe` dosyasını [git.gtahub.st sürümlerinden](https://git.gtahub.st/TrustNo1/Darner/releases) indirir. **Install old** daha eski bir sürüm seçmenizi sağlar; örneğin en yenisi sorun çıkarıyorsa.
   - İkisi de önce oyun dosyalarının klasörünü sorar.
   - **Check for updates** daha yeni bir sürüm olup olmadığını söyler.
   - **Play with Framegen** oyunu başlatır. Çıktısı ve bir giriş kutusu sayfada görünür.

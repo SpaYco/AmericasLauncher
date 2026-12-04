@@ -1,7 +1,7 @@
 <h1 align="center">☕ <a href="https://buymeacoffee.com/americaslauncher"><b>УГОСТИТЕ МЕНЯ КОФЕ</b></a></h1>
 <p align="center"><b>Вы можете угостить меня кофе, чтобы поддержать и развивать Americas Launcher. Помните: лаунчер бесплатный и всегда останется бесплатным!</b></p>
 
-[English](../README.md) | [Türkçe](README.tr.md) | **Русский** | [中文](README.zh.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | [Português (BR)](README.pt-BR.md) | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [Français](README.fr.md)
+[English](../README.md) | [Türkçe](README.tr.md) | **Русский** | [中文](README.zh.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | [Português (BR)](README.pt-BR.md) | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [Français](README.fr.md) | [ไทย](README.th.md)
 
 ## Содержание
 
@@ -60,7 +60,7 @@
 Нажмите **Install / Update** на вкладке Launch. Лаунчер сделает всё сам:
 
 - Проверит инструменты, которые нужны раннеру (Git, Visual Studio C++ Build Tools и Rust), и установит недостающие через `winget`. В первый раз это может занять несколько минут.
-- Большинство раннеров — это **исходные проекты**: лаунчер скачивает код с GitHub или Codefloe через `git` и **собирает** его на вашем ПК. Каждый шаг виден в окне журнала внизу.
+- Большинство раннеров — это **исходные проекты**: лаунчер скачивает код с GitHub или git.gtahub.st через `git` и **собирает** его на вашем ПК. Каждый шаг виден в окне журнала внизу.
 - По завершении карточка покажет, что раннер установлен. Позже **Check Update / Update** загрузит самую новую версию.
 
 ### 4. Запустите игру
@@ -72,7 +72,7 @@
 Большинство следует шагам выше. Эти четыре работают иначе:
 
 - **Darner (Old Nvidia-VIctory):** у него есть собственная страница в **Launch** вместо обычной карточки.
-  - **Install last** скачивает самый новый `darner.exe` из [релизов на Codefloe](https://codefloe.com/TrustNo1/Darner/releases). **Install old** позволяет выбрать более ранний релиз, например если новый работает с ошибкой.
+  - **Install last** скачивает самый новый `darner.exe` из [релизов на git.gtahub.st](https://git.gtahub.st/TrustNo1/Darner/releases). **Install old** позволяет выбрать более ранний релиз, например если новый работает с ошибкой.
   - Обе кнопки сначала спрашивают папку с файлами игры.
   - **Check for updates** сообщает, есть ли более новая версия.
   - **Play with Framegen** запускает игру. Её вывод и поле ввода появляются на странице.

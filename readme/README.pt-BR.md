@@ -1,7 +1,7 @@
 <h1 align="center">☕ <a href="https://buymeacoffee.com/americaslauncher"><b>ME PAGUE UM CAFÉ</b></a></h1>
 <p align="center"><b>Você pode me pagar um café para apoiar e desenvolver o Americas Launcher. Lembre-se: o Launcher é gratuito e sempre será!</b></p>
 
-[English](../README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | **Português (BR)** | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [Français](README.fr.md)
+[English](../README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | **Português (BR)** | [हिन्दी](README.hi.md) | [Українська](README.uk.md) | [Français](README.fr.md) | [ไทย](README.th.md)
 
 ## Índice
 
@@ -60,7 +60,7 @@ Um *runner* é o programa que inicia o seu jogo. Vá em **Launch** e clique no c
 Clique em **Install / Update** na página Launch. O launcher faz tudo para você:
 
 - Verifica as ferramentas de que um runner precisa (Git, Visual Studio C++ Build Tools e Rust) e instala as que faltarem com o `winget`. Na primeira vez pode levar vários minutos.
-- A maioria dos runners são **projetos de código-fonte**: o launcher baixa o código do GitHub ou do Codefloe com `git` e o **compila** no seu PC. Você acompanha cada passo na caixa de log embaixo.
+- A maioria dos runners são **projetos de código-fonte**: o launcher baixa o código do GitHub ou do git.gtahub.st com `git` e o **compila** no seu PC. Você acompanha cada passo na caixa de log embaixo.
 - Quando terminar, o cartão mostra que o runner está instalado. Depois, **Check Update / Update** baixa a versão mais nova.
 
 ### 4. Inicie o jogo
@@ -72,7 +72,7 @@ Clique em **Launch Game**. Antes aparece um aviso rápido. Clique em **Stop Game
 A maioria segue os passos acima. Estes quatro funcionam de outro jeito:
 
 - **Darner (Old Nvidia-VIctory):** tem uma página própria em **Launch**, em vez de um cartão comum.
-  - **Install last** baixa o `darner.exe` mais recente das suas [releases no Codefloe](https://codefloe.com/TrustNo1/Darner/releases). **Install old** deixa escolher uma versão anterior, por exemplo se a mais nova tiver algum problema.
+  - **Install last** baixa o `darner.exe` mais recente das suas [releases no git.gtahub.st](https://git.gtahub.st/TrustNo1/Darner/releases). **Install old** deixa escolher uma versão anterior, por exemplo se a mais nova tiver algum problema.
   - Os dois pedem primeiro a pasta com os arquivos do jogo.
   - **Check for updates** avisa se há uma versão mais nova.
   - **Play with Framegen** inicia o jogo. A saída dele e uma caixa de entrada aparecem na página.

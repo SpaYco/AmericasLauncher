@@ -34,7 +34,7 @@ public sealed class AppConfig
     public bool UseRecommended { get; set; } = true;
     public bool AutoUpdate { get; set; } = false;
 
-    /// <summary>Launcher language: "en", "ru", "es" or "fr".</summary>
+    /// <summary>Launcher language: "en", "ru", "es", "fr", "tr", "pl" or "pt".</summary>
     public string Language { get; set; } = "en";
 
     /// <summary>
@@ -61,4 +61,7 @@ public sealed class AppConfig
 
     /// <summary>Runner id -> installed source revision (short git hash).</summary>
     public Dictionary<string, string> InstalledVersions { get; set; } = new();
+
+    /// <summary>Auto Save: runner label ("Darner" or "VIctory") -> the name of the save installed there.</summary>
+    public Dictionary<string, string> AutoSaveInstalled { get; set; } = new();
 }
